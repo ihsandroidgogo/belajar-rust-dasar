@@ -26,3 +26,15 @@ untuk menjalankan program utama nya berubah sesuai nama project kamu, contoh :
 ```bash
 cargo run --bin hello_cargo
 ```
+
+Untuk bikin distribution file :
+
+versi dev 
+```
+cargo build
+```
+
+versi release
+```
+cargo build --release
+```
