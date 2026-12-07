@@ -65,3 +65,8 @@ atau jika ingin keliatan hasil nya
 ```
 cargo test nama_test_function -- --exact --nocapture
 ```
+
+**Data Type :**
+- Scalar
+- Compound
+
