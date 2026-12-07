@@ -38,3 +38,30 @@ versi release
 ```
 cargo build --release
 ```
+
+----
+
+Didalam Rust, 1 Project hanya bisa menggunakana satu main function.
+
+Oleh karena itu alternatif nya adalah memakai **unit test**.
+
+### Unit Test
+
+Unit test adalah kode yang memang dikhususkan untuk percobaan saja
+
+```
+#[test]
+fn hello_world_test() {
+    println!("Hello, Ayana!");
+}
+```
+
+Cara jalanin nya
+```
+cargo test nama_test_function -- --exact
+```
+
+atau jika ingin keliatan hasil nya
+```
+cargo test nama_test_function -- --exact --nocapture
+```
