@@ -9,6 +9,8 @@ fn hello_world_test() {
 
 #[test]
 fn test_variabel(){
-    let nama = "Mona";
-    println!("Hello {nama}!")
+    let mut nama = "Mona";
+    println!("Hello {nama}!");
+    nama = "Dina";
+    println!("Hello {nama}!");
 }
