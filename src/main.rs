@@ -14,3 +14,9 @@ fn test_variabel(){
     nama = "Dina";
     println!("Hello {nama}!");
 }
+
+#[test]
+fn explicit(){
+    let umur :i32 = 30;
+    println!("Umur: {umur}");
+}
