@@ -27,3 +27,18 @@ fn konversi_angka(){
     let b : i32 = a as i32;
     println!("Nilai a: {a}, Nilai b: {b}");
 }
+
+#[test]
+fn hitung_angka(){
+    let a = 10;
+    let b = 20;
+    let c = a + b;
+    println!("Hasil penjumlahan: {c}");
+}
+
+#[test]
+fn bolean(){
+    let a = true;
+    let b : bool = false;
+    println!("Nilai a: {a}, Nilai b: {b}");
+}
