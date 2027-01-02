@@ -55,3 +55,15 @@ fn perbandingan(){
     let hasil = 10 > 5;
     println!("Hasil perbandingan: {hasil}");
 }
+
+#[test]
+fn boolean_operator(){
+    let absen = 70;
+    let nilai_akhir = 80;
+
+    let lulus = absen >= 75;
+    let lulus_nilai_akhir = nilai_akhir >= 75;
+
+    let lulus_final = lulus && lulus_nilai_akhir;
+    println!("Nilai kelulusan: {lulus_final}");
+}
