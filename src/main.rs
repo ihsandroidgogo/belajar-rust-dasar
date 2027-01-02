@@ -49,3 +49,9 @@ fn augmented_angka(){
     a += 5;
     println!("Hasil penjumlahan: {a}");
 }
+
+#[test]
+fn perbandingan(){
+    let hasil = 10 > 5;
+    println!("Hasil perbandingan: {hasil}");
+}
