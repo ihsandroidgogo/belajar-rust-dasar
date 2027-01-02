@@ -42,3 +42,10 @@ fn bolean(){
     let b : bool = false;
     println!("Nilai a: {a}, Nilai b: {b}");
 }
+
+#[test]
+fn augmented_angka(){
+    let mut a = 10;
+    a += 5;
+    println!("Hasil penjumlahan: {a}");
+}
