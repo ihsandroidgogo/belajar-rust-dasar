@@ -58,12 +58,18 @@ fn perbandingan(){
 
 #[test]
 fn boolean_operator(){
-    let absen = 70;
-    let nilai_akhir = 80;
+    let absen: i32 = 70;
+    let nilai_akhir: i32 = 80;
 
-    let lulus = absen >= 75;
-    let lulus_nilai_akhir = nilai_akhir >= 75;
+    let lulus: bool = absen >= 75;
+    let lulus_nilai_akhir: bool = nilai_akhir >= 75;
 
-    let lulus_final = lulus && lulus_nilai_akhir;
+    let lulus_final: bool = lulus && lulus_nilai_akhir;
     println!("Nilai kelulusan: {lulus_final}");
+}
+
+#[test]
+fn char_type(){
+    let huruf: char = 'A';
+    println!("Huruf: {huruf}");
 }
